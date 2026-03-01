@@ -1,0 +1,11 @@
+import java.io.File;
+
+public class FileUtils {
+
+    public static void createDirectory(String path) {
+        File dir = new File(path);
+        if (!dir.exists()) {
+            dir.mkdirs();
+        }
+    }
+}
